@@ -15,6 +15,7 @@ Solutions to some of the Advent of Code 2025 problems using SQLite.
 ```bash
 aoc-in-sql/
 ├── .gitignore
+├── .gitattributes
 ├── README.md
 ├── run.py                 # runner to execute SQL solutions
 ├── inputs.example/        # example input folder
