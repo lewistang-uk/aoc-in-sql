@@ -15,6 +15,7 @@ Solutions to Advent of Code puzzles using SQLite. The current collection contain
 ```bash
 aoc-in-sql/
 ├── .gitignore
+├── .gitattributes
 ├── README.md
 ├── run.py                 # runner to execute SQL solutions
 ├── inputs.example/        # example input folder
