@@ -4,3 +4,7 @@ aoc.db
 
 # personal test script
 run_test.py
+
+# Python cache
+__pycache__/
+*.py[cod]

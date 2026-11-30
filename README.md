@@ -1,6 +1,6 @@
 # aoc-in-sql
 
-Solutions to some of the Advent of Code 2025 problems using SQLite.
+Solutions to Advent of Code puzzles using SQLite. The current collection contains solutions to the 2025 problems.
 
 ---
 
@@ -22,19 +22,26 @@ aoc-in-sql/
 └── sql/                   # contains all SQL queries used
 ```
 
-Inputs can be obtained from https://adventofcode.com/2025 after creating an account. These should be saved into text documents in an inputs/ folder. An example is in the repository.
+Inputs can be obtained from https://adventofcode.com/2026 after creating an account. Save each personal input as `inputs/dayXX.txt`, for example `inputs/day01.txt`. A public example is available in `inputs.example/day01.txt`.
 
 ---
 
 ## Instructions
 
-Clone the repository, add input files, run the run.py script. Python version used is 3.14.2.
+Clone the repository, add input files, and run the `run.py` script. Python version used is 3.14.2.
 
 ```bash
 git clone https://github.com/lewistang-uk/aoc-in-sql.git
 cd aoc-in-sql
 # add input text documents as inputs/dayXX.txt
 python run.py
+```
+
+To run only selected solutions:
+
+```bash
+python run.py --day 1
+python run.py --day 1 --part 2
 ```
 
 ---
@@ -56,7 +63,7 @@ This forces creative use of strings for data structures, for example, a queue in
 
 ---
 
-## Solutions
+## Solutions (2025)
 
 Key: 
 
@@ -64,22 +71,6 @@ Key:
 - ☑️ - solved but rework needed
 - 🟠 - unsolved
 
-<<<<<<< Updated upstream
-| Day | Part 1 | Part 2 | Notes |
-|:---:|:------:|:------:|:----:|
-| 01 | ✅ | ✅ | [Notes](./notes/day01.md) |
-| 02 | ✅ | ✅ | [Notes](./notes/day02.md) |
-| 03 | ✅ | ✅ | [Notes](./notes/day03.md) |
-| 04 | ✅ | ✅ | [Notes](./notes/day04.md) |
-| 05 | ✅ | ✅ | [Notes](./notes/day05.md) |
-| 06 | ✅ | ✅ | [Notes](./notes/day06.md) |
-| 07 | ✅ | ✅ | [Notes](./notes/day07.md) |
-| 08 | ✅ | ✅ | [Notes](./notes/day08.md) |
-| 09 | ✅ | ✅ | [Notes](./notes/day09.md) |
-| 10 | ✅ | 🟠 | [Notes](./notes/day10.md) |
-| 11 | ✅ | ☑️ | [Notes](./notes/day11.md) |
-| 12 | ✅ | ✅\* | [Notes](./notes/day12.md) |
-=======
 | Day | Part 1 | Part 2 | Notes | Main Techniques |
 |:---:|:------:|:------:|:-----:|:----------:|
 | 01 | ✅ | ✅ | [Notes](./notes/day01.md) | `Window Functions` `Mathematics` `Aggregation` |
@@ -94,7 +85,6 @@ Key:
 | 10 | ✅ | 🟠 | [Notes](./notes/day10.md) | `Recursive CTEs` `String Manipulation` `Mathematics` |
 | 11 | ✅ | ☑️ | [Notes](./notes/day11.md) | `Recursive CTEs` `Query Optimisation` |
 | 12 | ✅ | ✅\* | [Notes](./notes/day12.md) | `String Manipulation` `Gaps and Islands` `Recursive CTEs` |
->>>>>>> Stashed changes
 
 \* The final day of Advent of Code does not have a part 2.
 
