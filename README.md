@@ -1,6 +1,6 @@
 # aoc-in-sql
 
-Solutions to Advent of Code puzzles using SQLite. The current collection contains solutions to the 2025 problems.
+Solutions to Advent of Code puzzles using SQLite. The collection contains solutions to the 2025 and 2026 problems.
 
 ---
 
@@ -19,15 +19,17 @@ aoc-in-sql/
 ├── README.md
 ├── run.py                 # runner to execute SQL solutions
 ├── inputs/
-│   └── 2025/              # personal 2025 puzzle inputs (not tracked)
+│   ├── 2025/              # personal 2025 puzzle inputs (not tracked)
+│   └── 2026/              # personal 2026 puzzle inputs (not tracked)
 ├── inputs.example/        # example input folder
 ├── notes/
 │   └── 2025/              # notes for 2025 solutions
 └── sql/
-    └── 2025/              # SQL solutions for 2025
+    ├── 2025/              # SQL solutions for 2025
+    └── 2026/              # SQL solutions for 2026
 ```
 
-Inputs can be obtained from https://adventofcode.com/2025 after creating an account. Save each personal input as `inputs/2025/dayXX.txt`, for example `inputs/2025/day01.txt`. A public example is available in `inputs.example/day01.txt`.
+Inputs can be obtained from https://adventofcode.com after creating an account. Save personal inputs by year as `inputs/2025/dayXX.txt` or `inputs/2026/dayXX.txt`, for example `inputs/2026/day01.txt`. A public example is available in `inputs.example/day01.txt`.
 
 ---
 
@@ -65,6 +67,20 @@ Note that SQLite does not have a splitting function or regular expressions by de
 Recursive CTEs are the only way to implement recursion or iteration. 
 However, these are very restrictive - aggregation is not permitted, and other CTEs cannot be defined within a recursive CTE.
 This forces creative use of strings for data structures, for example, a queue in [Day 4 Part 2](./sql/2025/day04_p2.sql) and a union-find in [Day 8 Part 2](./sql/2025/day08_p2.sql).
+
+---
+
+## Solutions (2026)
+
+Key:
+
+- ✅ - solved
+- ☑️ - solved but rework needed
+- 🟠 - unsolved
+
+| Day | Part 1 | Part 2 | Notes | Main Techniques |
+|:---:|:------:|:------:|:-----:|:----------:|
+| 01 | ✅ | ✅ | - | `Aggregation` `Mathematics` |
 
 ---
 
