@@ -2,7 +2,7 @@
 
 **[❓ Problem](https://adventofcode.com/2025/day/12)**
 
-**[1️⃣ Part 1 Solution](https://github.com/lewistang-uk/aoc-in-sql/blob/main/sql/day12_p1.sql)**
+**[1️⃣ Part 1 Solution](https://github.com/lewistang-uk/aoc-in-sql/blob/main/sql/2025/day12_p1.sql)**
 
 ## ⛏️ Techniques Used
 

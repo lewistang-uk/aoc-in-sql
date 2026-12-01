@@ -4,6 +4,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+YEAR = 2025
 
 parser = argparse.ArgumentParser(description="Load Advent of Code inputs and run SQLite solutions.")
 parser.add_argument("--day", type=int, choices=range(1, 26), help="run solutions for one day")
@@ -17,11 +18,11 @@ if args.part is not None and args.day is None:
 conn = sqlite3.connect(ROOT / "aoc.db")
 cursor = conn.cursor()
 
-input_folder = ROOT / "inputs"
+input_folder = ROOT / "inputs" / str(YEAR)
 if not input_folder.is_dir():
     raise FileNotFoundError(
         f"No inputs folder found at {input_folder}. "
-        "Create it and add dayXX.txt files."
+        f"Create it and add dayXX.txt files for {YEAR}."
     )
 
 input_files = sorted(
@@ -60,7 +61,13 @@ for file in input_files:
 conn.commit()
 
 # run sql queries
-sql_folder = ROOT / "sql"
+sql_folder = ROOT / "sql" / str(YEAR)
+if not sql_folder.is_dir():
+    raise FileNotFoundError(
+        f"No SQL solution folder found at {sql_folder}. "
+        f"Create it and add dayXX_pX.sql files for {YEAR}."
+    )
+
 sql_files = sorted(
     (file for file in sql_folder.iterdir() if file.is_file()),
     key=lambda file: file.name,

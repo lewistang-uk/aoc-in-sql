@@ -18,12 +18,16 @@ aoc-in-sql/
 ├── .gitattributes
 ├── README.md
 ├── run.py                 # runner to execute SQL solutions
+├── inputs/
+│   └── 2025/              # personal 2025 puzzle inputs (not tracked)
 ├── inputs.example/        # example input folder
-├── notes/                 # description of solutions
-└── sql/                   # contains all SQL queries used
+├── notes/
+│   └── 2025/              # notes for 2025 solutions
+└── sql/
+    └── 2025/              # SQL solutions for 2025
 ```
 
-Inputs can be obtained from https://adventofcode.com/2026 after creating an account. Save each personal input as `inputs/dayXX.txt`, for example `inputs/day01.txt`. A public example is available in `inputs.example/day01.txt`.
+Inputs can be obtained from https://adventofcode.com/2025 after creating an account. Save each personal input as `inputs/2025/dayXX.txt`, for example `inputs/2025/day01.txt`. A public example is available in `inputs.example/day01.txt`.
 
 ---
 
@@ -34,7 +38,7 @@ Clone the repository, add input files, and run the `run.py` script. Python versi
 ```bash
 git clone https://github.com/lewistang-uk/aoc-in-sql.git
 cd aoc-in-sql
-# add input text documents as inputs/dayXX.txt
+# add input text documents as inputs/2025/dayXX.txt
 python run.py
 ```
 
@@ -60,7 +64,7 @@ Note that SQLite does not have a splitting function or regular expressions by de
 
 Recursive CTEs are the only way to implement recursion or iteration. 
 However, these are very restrictive - aggregation is not permitted, and other CTEs cannot be defined within a recursive CTE.
-This forces creative use of strings for data structures, for example, a queue in [Day 4 Part 2](./sql/day04_p2.sql) and a union-find in [Day 8 Part 2](./sql/day08_p2.sql).
+This forces creative use of strings for data structures, for example, a queue in [Day 4 Part 2](./sql/2025/day04_p2.sql) and a union-find in [Day 8 Part 2](./sql/2025/day08_p2.sql).
 
 ---
 
@@ -74,18 +78,18 @@ Key:
 
 | Day | Part 1 | Part 2 | Notes | Main Techniques |
 |:---:|:------:|:------:|:-----:|:----------:|
-| 01 | ✅ | ✅ | [Notes](./notes/day01.md) | `Window Functions` `Mathematics` `Aggregation` |
-| 02 | ✅ | ✅ | [Notes](./notes/day02.md) | `Mathematics` `Recursive CTEs` |
-| 03 | ✅ | ✅ | [Notes](./notes/day03.md) | `String Manipulation` `Recursive CTEs` |
-| 04 | ✅ | ✅ | [Notes](./notes/day04.md) | `Recursive CTEs` `String Manipulation` |
-| 05 | ✅ | ✅ | [Notes](./notes/day05.md) | `Joins` `Window Functions` `Subqueries` |
-| 06 | ✅ | ✅ | [Notes](./notes/day06.md) | `Gaps and Islands` `Recursive CTEs` `Mathematics` |
-| 07 | ✅ | ✅ | [Notes](./notes/day07.md) | `Recursive CTEs` `Subqueries` | 
-| 08 | ✅ | ✅ | [Notes](./notes/day08.md) | `String Manipulation` `Recursive CTEs` `Joins` |
-| 09 | ✅ | ✅ | [Notes](./notes/day09.md) | `Query Optimisation` `Subqueries` `Joins` |
-| 10 | ✅ | 🟠 | [Notes](./notes/day10.md) | `Recursive CTEs` `String Manipulation` `Mathematics` |
-| 11 | ✅ | ☑️ | [Notes](./notes/day11.md) | `Recursive CTEs` `Query Optimisation` |
-| 12 | ✅ | ✅\* | [Notes](./notes/day12.md) | `String Manipulation` `Gaps and Islands` `Recursive CTEs` |
+| 01 | ✅ | ✅ | [Notes](./notes/2025/day01.md) | `Window Functions` `Mathematics` `Aggregation` |
+| 02 | ✅ | ✅ | [Notes](./notes/2025/day02.md) | `Mathematics` `Recursive CTEs` |
+| 03 | ✅ | ✅ | [Notes](./notes/2025/day03.md) | `String Manipulation` `Recursive CTEs` |
+| 04 | ✅ | ✅ | [Notes](./notes/2025/day04.md) | `Recursive CTEs` `String Manipulation` |
+| 05 | ✅ | ✅ | [Notes](./notes/2025/day05.md) | `Joins` `Window Functions` `Subqueries` |
+| 06 | ✅ | ✅ | [Notes](./notes/2025/day06.md) | `Gaps and Islands` `Recursive CTEs` `Mathematics` |
+| 07 | ✅ | ✅ | [Notes](./notes/2025/day07.md) | `Recursive CTEs` `Subqueries` | 
+| 08 | ✅ | ✅ | [Notes](./notes/2025/day08.md) | `String Manipulation` `Recursive CTEs` `Joins` |
+| 09 | ✅ | ✅ | [Notes](./notes/2025/day09.md) | `Query Optimisation` `Subqueries` `Joins` |
+| 10 | ✅ | 🟠 | [Notes](./notes/2025/day10.md) | `Recursive CTEs` `String Manipulation` `Mathematics` |
+| 11 | ✅ | ☑️ | [Notes](./notes/2025/day11.md) | `Recursive CTEs` `Query Optimisation` |
+| 12 | ✅ | ✅\* | [Notes](./notes/2025/day12.md) | `String Manipulation` `Gaps and Islands` `Recursive CTEs` |
 
 \* The final day of Advent of Code does not have a part 2.
 

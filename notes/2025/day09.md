@@ -2,9 +2,9 @@
 
 **[❓ Problem](https://adventofcode.com/2025/day/9)**
 
-**[1️⃣ Part 1 Solution](https://github.com/lewistang-uk/aoc-in-sql/blob/main/sql/day09_p1.sql)**
+**[1️⃣ Part 1 Solution](https://github.com/lewistang-uk/aoc-in-sql/blob/main/sql/2025/day09_p1.sql)**
 
-**[2️⃣ Part 2 Solution](https://github.com/lewistang-uk/aoc-in-sql/blob/main/sql/day09_p2.sql)**
+**[2️⃣ Part 2 Solution](https://github.com/lewistang-uk/aoc-in-sql/blob/main/sql/2025/day09_p2.sql)**
 
 ## ⛏️ Techniques Used
 
