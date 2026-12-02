@@ -14,8 +14,8 @@ WITH RECURSIVE find (ln, curr, i, ct) AS (
         i+1,
         CASE 
             WHEN curr = substr(ln, i, 1) 
-            THEN count + 6 
-            ELSE count + ((instr("roygbv", substr(ln, i, 1)) - instr("roygbv", curr) + 6) % 6)
+            THEN ct + 6 
+            ELSE ct + ((instr("roygbv", substr(ln, i, 1)) - instr("roygbv", curr) + 6) % 6)
         END
     FROM find
     WHERE i <= LENGTH(ln)
