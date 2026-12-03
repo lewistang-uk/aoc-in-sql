@@ -81,6 +81,8 @@ Key:
 | Day | Part 1 | Part 2 | Notes | Main Techniques |
 |:---:|:------:|:------:|:-----:|:----------:|
 | 01 | ✅ | ✅ | - | `Aggregation` `Mathematics` |
+| 02 | ✅ | ✅ | - | `Recursive CTEs` `Mathematics` `Window Functions` |
+| 03 | ✅ | ✅ | - | `Recursive CTEs` `Complex Joins` `Mathematics` |
 
 ---
 
