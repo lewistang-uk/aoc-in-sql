@@ -83,6 +83,8 @@ Key:
 | 01 | ✅ | ✅ | - | `Aggregation` `Mathematics` |
 | 02 | ✅ | ✅ | - | `Recursive CTEs` `Mathematics` `Window Functions` |
 | 03 | ✅ | ✅ | - | `Recursive CTEs` `Complex Joins` `Mathematics` |
+| 04 | ✅ | ☑️ | - | `Recursive CTEs` `Mathematics` |
+| 05 | ✅ | ✅ | - | `Recursive CTEs` `Complex Joins` |
 
 ---
 
