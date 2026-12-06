@@ -58,6 +58,7 @@ python run.py --day 1 --part 2
 Each puzzle input is read from a text file by the run.py script and saved line-by-line into a table. 
 The query is then read and executed, with the output printed to stdout.
 No Python helper functions were used other than the above.
+GitHub Copilot is used only to maintain the repository; all solutions are my work.
 
 Each solution runs in a single SQL query using SQLite version 3.50.4. 
 No CREATE, DELETE or INSERT statements were used.
@@ -66,7 +67,8 @@ Note that SQLite does not have a splitting function or regular expressions by de
 
 Recursive CTEs are the only way to implement recursion or iteration. 
 However, these are very restrictive - aggregation is not permitted, and other CTEs cannot be defined within a recursive CTE.
-This forces creative use of strings for data structures, for example, a queue in [Day 4 Part 2](./sql/2025/day04_p2.sql) and a union-find in [Day 8 Part 2](./sql/2025/day08_p2.sql).
+This forces creative use of strings for implicit data structures, for example, 
+a queue in [Day 4 Part 2](./sql/2025/day04_p2.sql) and a union-find in [Day 8 Part 2](./sql/2025/day08_p2.sql).
 
 ---
 
@@ -80,21 +82,15 @@ Key:
 
 | Day | Part 1 | Part 2 | Notes | Main Techniques |
 |:---:|:------:|:------:|:-----:|:----------:|
-| 01 | ✅ | ✅ | - | `Aggregation` `Mathematics` |
-| 02 | ✅ | ✅ | - | `Recursive CTEs` `Mathematics` `Window Functions` |
-| 03 | ✅ | ✅ | - | `Recursive CTEs` `Complex Joins` `Mathematics` |
-| 04 | ✅ | ☑️ | - | `Recursive CTEs` `Mathematics` |
-| 05 | ✅ | ✅ | - | `Recursive CTEs` `Complex Joins` |
+| 01 | ✅ | ✅ | [Notes](./notes/2026/day01.md) | `Aggregation` `Mathematics` |
+| 02 | ✅ | ✅ | [Notes](./notes/2026/day02.md) | `Recursive CTEs` `Mathematics` `Window Functions` |
+| 03 | ✅ | ✅ | [Notes](./notes/2026/day03.md) | `Recursive CTEs` `Complex Joins` `Mathematics` |
+| 04 | ✅ | ☑️ | [Notes](./notes/2026/day04.md) | `Subqueries` `Mathematics` |
+| 05 | ✅ | ✅ | [Notes](./notes/2026/day05.md) | `Recursive CTEs` `Complex Joins` |
 
 ---
 
 ## Solutions (2025)
-
-Key: 
-
-- ✅ - solved
-- ☑️ - solved but rework needed
-- 🟠 - unsolved
 
 | Day | Part 1 | Part 2 | Notes | Main Techniques |
 |:---:|:------:|:------:|:-----:|:----------:|
